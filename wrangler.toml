@@ -1,0 +1,11 @@
+name = "universo-agv-cotacao-v3"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[browser]
+binding = "BROWSER"
+
+[vars]
+COTACAO_BASE_URL = "https://agv.evex7.com.br"
+ALLOWED_ORIGINS = "*"
